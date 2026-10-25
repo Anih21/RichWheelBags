@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48" fill="none">
+  <!-- Text: RICHWH -->
+  <text x="0" y="32" font-family="'Manrope', 'Montserrat', 'DM Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="2" fill="currentColor">RICHWH</text>
+  
+  <!-- Stylized EE Mark -->
+  <g transform="translate(152, 10)">
+    <!-- First E -->
+    <g transform="skewX(-16)">
+      <rect x="0" y="0" width="12" height="4.2" rx="1" fill="#f2b705"/>
+      <rect x="0" y="9.2" width="11" height="4" rx="1" fill="currentColor"/>
+      <rect x="0" y="18.4" width="12" height="4.2" rx="1" fill="#f2b705"/>
+    </g>
+    <!-- Second E -->
+    <g transform="translate(17, 0) skewX(-16)">
+      <rect x="0" y="0" width="12" height="4.2" rx="1" fill="#f2b705"/>
+      <rect x="0" y="9.2" width="11" height="4" rx="1" fill="currentColor"/>
+      <rect x="0" y="18.4" width="12" height="4.2" rx="1" fill="#f2b705"/>
+    </g>
+  </g>
+
+  <!-- Letter L -->
+  <text x="194" y="32" font-family="'Manrope', 'Montserrat', 'DM Sans', sans-serif" font-size="28" font-weight="800" letter-spacing="2" fill="currentColor">L</text>
+  
+  <!-- Subtitle -->
+  <text x="2" y="45" font-family="'DM Sans', sans-serif" font-size="8.5" font-weight="600" letter-spacing="5" fill="#77765b">BAGS &amp; LUGGAGE</text>
+</svg>
